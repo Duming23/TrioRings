@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!使用说明.md
+!preview.gif
+!tiktoken-LICENSE.txt
+!icons-license.txt
+!zstd-license.txt
